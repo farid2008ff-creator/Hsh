@@ -1,0 +1,6 @@
+{
+  "name": "AzeFlix",
+  "description": "Bütün formatları dəstəkləyən sadə ExoPlayer əsaslı Film və Serial (Dizi) tətbiqi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
