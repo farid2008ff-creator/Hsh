@@ -1,0 +1,15 @@
+#EXTINF:-, AzTV HD
+https://tr.canlitv.watch/az-tv/3
+#EXTINF:-, Ictimai TV HD
+https://tr.canlitv.watch/ictimai-tv/2
+#EXTINF:-, FTV HD
+https://tr.canlitv.watch/fortuna-tv
+#EXTINF:-, Xezer TV HD
+https://tr.canlitv.watch/xezer-tv/2
+#EXTINF:-, ARB
+https://tr.canlitv.watch/arb-tv/2
+#EXTINF:-, ARB 24
+https://tr.canlitv.watch/arb-24
+#EXTINF:-, ARB Gunesh 
+https://tv.canlitvvolo.com/arb-gunes-tv/
+
